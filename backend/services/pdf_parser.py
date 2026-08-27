@@ -6,19 +6,17 @@ def extract_text_from_pdf(file_path):
     Extract text from a PDF while preserving page numbers.
     """
 
-    document = pymupdf.open(file_path)
-
     pages = []
 
-    for page_number, page in enumerate(document, start=1):
+    with pymupdf.open(file_path) as document:
 
-        text = page.get_text("text")
+        for page_number, page in enumerate(document, start=1):
 
-        pages.append({
-            "page_number": page_number,
-            "text": text
-        })
+            text = page.get_text("text")
 
-    document.close()
+            pages.append({
+                "page_number": page_number,
+                "text": text
+            })
 
     return pages

@@ -13,5 +13,5 @@ for clause in clauses:
     print("\n==============================")
     print("CLAUSE:", clause["clause_number"])
     print("TITLE:", clause["title"])
-    print("PAGE:", clause["page"])
+    print("PAGE:", clause["page_number"])
     print("TEXT:", clause["text"])

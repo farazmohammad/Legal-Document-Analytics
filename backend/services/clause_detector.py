@@ -16,7 +16,6 @@ def detect_clauses(pages):
 
     for page in pages:
 
-        # Your pdf_parser returns dictionaries
         page_number = page["page_number"]
         page_text = page["text"]
 
@@ -44,7 +43,7 @@ def detect_clauses(pages):
                 current_clause = {
                     "clause_number": clause_number,
                     "title": title,
-                    "page": page_number,
+                    "page_number": page_number,
                     "text": ""
                 }
 
